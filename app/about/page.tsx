@@ -8,7 +8,7 @@ import { SafeImage } from "@/components/safe-image";
 const teamMembers = [
   {
     name: "Anastasiya Dmytryk",
-    role: "SEO",
+    role: "CEO",
     initials: "AD",
     linkedin: "https://www.linkedin.com/in/anastasiya-dmytryk-009a29204/",
     image: "/images/logo_favi/nastia.png"
