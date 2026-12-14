@@ -23,6 +23,7 @@ const teamMembers = [
     name: "Danil Gorbunov",
     role: "Product Designer & Full-Stack Developer",
     initials: "DG",
+    linkedin: "https://www.linkedin.com/in/danilgorbunov/",
     image: "/images/logo_favi/danil.png"
   }
 ];
