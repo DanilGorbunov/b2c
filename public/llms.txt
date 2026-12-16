@@ -1,0 +1,9 @@
+# B2Stack
+
+> B2Stack is a product design and development studio. We design and build web, mobile and AI products for startups and enterprises: user research and strategy, UI/UX design, interactive prototyping, and frontend development with AI integration.
+
+## Pages
+- [Home and services](https://b2stack.com/): what we do and how we work
+- [Portfolio](https://b2stack.com/portfolio): selected projects, including AI voice agents, AI e-commerce, CRM and dashboards
+- [About](https://b2stack.com/about): mission and key members
+- [Contact](https://b2stack.com/contact): how to reach the team

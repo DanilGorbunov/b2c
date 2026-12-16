@@ -9,10 +9,36 @@ import type { Metadata } from "next";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Danil Gorbunov - Product Designer",
+  metadataBase: new URL("https://b2stack.com"),
+  title: {
+    default: "B2Stack | AI-powered product design and development",
+    template: "%s | B2Stack",
+  },
   description:
-    "Portfolio of Danil Gorbunov, a product designer with 12 years of experience in UX/UI design and frontend development.",
+    "B2Stack designs and builds web, mobile and AI products for startups and enterprises: user research, UI/UX design, interactive prototypes, frontend development and AI integration.",
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
+  openGraph: {
+    type: "website",
+    siteName: "B2Stack",
+    url: "https://b2stack.com",
+    title: "B2Stack | AI-powered product design and development",
+    description:
+      "Full-cycle product design and development with AI integration: research, UI/UX, prototypes, frontend.",
+  },
+  twitter: { card: "summary_large_image" },
   generator: "site_portfolio",
+};
+
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "B2Stack",
+  url: "https://b2stack.com",
+  logo: "https://b2stack.com/images/logo_favi/b2logo.svg",
+  sameAs: ["https://www.linkedin.com/company/b2stacks/"],
+  description:
+    "Product design and development studio: user research, UI/UX design, interactive prototyping, frontend development and AI integration.",
 };
 
 export default function RootLayout({
@@ -23,6 +49,10 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className} suppressHydrationWarning>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
